@@ -28,10 +28,11 @@ jobs:
           gradle-version: 8.10.2
 
       - name: Build mod
+        working-directory: ./minecraft-dash
         run: gradle build
 
       - name: Upload mod
         uses: actions/upload-artifact@v4
         with:
           name: minecraft-dash-fabric-1.21.1
-          path: build/libs/*.jar
+          path: minecraft-dash/build/libs/*.jar
