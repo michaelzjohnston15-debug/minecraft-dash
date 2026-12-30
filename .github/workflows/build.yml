@@ -29,8 +29,8 @@ jobs:
 
       - name: Build mod
         working-directory: ./minecraft-dash
-        run: gradle build
-
+        run: gradle build --no-daemon --no-parallel
+        
       - name: Upload mod
         uses: actions/upload-artifact@v4
         with:
