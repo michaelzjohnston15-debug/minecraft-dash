@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraft_dash",
+  "version": "${version}",
+  "name": "Minecraft Dash",
+  "description": "Press R to dash forward with a 2-second cooldown.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.dash.DashClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
